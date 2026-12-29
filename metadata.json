@@ -1,0 +1,6 @@
+{
+  "name": "ReelGrab",
+  "description": "Minimal mobile-first tool for downloading authorized Instagram Reels and direct public videos individually or as a ZIP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

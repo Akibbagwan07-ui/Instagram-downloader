@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">ReelGrab</string>
+    <string name="subtitle_tagline">Authorized Reels &amp; direct video downloader</string>
+
+    <!-- Modes -->
+    <string name="mode_profile">Profile URL</string>
+    <string name="mode_direct_urls">Direct URLs</string>
+
+    <!-- Inputs -->
+    <string name="profile_url_label">Instagram profile URL</string>
+    <string name="profile_url_placeholder">https://www.instagram.com/username/</string>
+    <string name="direct_url_label">Instagram Reel or HTTPS video URLs</string>
+    <string name="direct_url_placeholder">Paste multiple Reel URLs or direct .mp4 / .mov / .webm links (one per line)</string>
+    <string name="btn_paste">Paste</string>
+    <string name="btn_clear">Clear</string>
+    <string name="btn_fetch_reels">Fetch All Reels</string>
+    <string name="btn_fetch_media">Load Video URLs</string>
+    <string name="btn_fetching">Checking…</string>
+
+    <!-- API authorization -->
+    <string name="cd_api_settings">Authorized API and backend connection</string>
+    <string name="api_connected_badge">API Connected</string>
+    <string name="backend_connected_badge">Backend Ready</string>
+    <string name="api_connect_label">Connect API</string>
+    <string name="api_sheet_title">Authorized API &amp; Backend</string>
+    <string name="auth_tab_backend">Secure Backend</string>
+    <string name="auth_tab_graph">Graph API</string>
+    <string name="backend_sheet_description">Recommended for production. Connect your own HTTPS backend that manages Meta OAuth and App Secrets server-side — no Instagram credentials are stored inside the app.</string>
+    <string name="backend_url_label">Authorized Backend Base URL (HTTPS)</string>
+    <string name="backend_url_placeholder">https://api.yourdomain.com</string>
+    <string name="backend_session_label">Session Bearer Token (optional)</string>
+    <string name="backend_session_placeholder">Optional bearer token for your server</string>
+    <string name="backend_contract_hint">Endpoints: GET /api/status · POST /api/profile-reels · POST /api/resolve-urls</string>
+    <string name="api_sheet_description">For creators or testing: connect your own short-lived official Meta / Instagram Graph API access token. Tokens stay strictly in device memory and are sent only to official Meta Graph API endpoints.</string>
+    <string name="api_token_label">User Access Token</string>
+    <string name="api_token_placeholder">Paste your official Graph API token</string>
+    <string name="api_ig_user_id_label">Instagram User ID (optional for Facebook host)</string>
+    <string name="api_ig_user_id_placeholder">e.g. 17841400000000000</string>
+    <string name="btn_verify_connect">Verify &amp; Connect</string>
+    <string name="btn_disconnect">Disconnect</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_dismiss">Dismiss</string>
+
+    <!-- Limitation card -->
+    <string name="limitation_title">Authorized backend or API required</string>
+    <string name="limitation_action_direct">Use Direct URLs</string>
+    <string name="limitation_action_connect">Connect Backend / API</string>
+    <string name="limitation_action_open_profile">Open in Browser</string>
+
+    <!-- Selection & actions -->
+    <string name="select_all">Select All</string>
+    <string name="deselect_all">Deselect All</string>
+    <string name="selection_summary_fmt">%1$d of %2$d selected</string>
+    <string name="selection_summary_bytes_fmt">%1$d of %2$d selected · %3$s</string>
+    <string name="btn_download_selected_fmt">Download Selected (%1$d)</string>
+    <string name="btn_download_zip_fmt">Download Selected (%1$d) · ZIP</string>
+    <string name="btn_save_separate">Separate</string>
+    <string name="btn_retry">Retry</string>
+    <string name="btn_open">Open</string>
+    <string name="btn_share">Share</string>
+    <string name="btn_clear_list">Clear List</string>
+
+    <!-- Empty states -->
+    <string name="empty_profile_title">Ready to fetch authorized Reels</string>
+    <string name="empty_profile_body">Paste an Instagram profile URL above. Connect your secure backend or official Meta Graph API token to list authorized Reels.</string>
+    <string name="empty_direct_title">Add multiple Reel or video links</string>
+    <string name="empty_direct_body">Paste multiple Instagram Reel URLs (with backend/API connected) or direct HTTPS video links to select and download individually or as a ZIP.</string>
+    <string name="cd_empty_illustration">Illustration of reel video cards ready to download</string>
+
+    <!-- Progress & status -->
+    <string name="status_downloaded">Saved to Downloads/ReelGrab</string>
+    <string name="status_zip_ready_fmt">ZIP saved (%1$d videos)</string>
+    <string name="status_partial_zip_fmt">ZIP saved (%1$d ok, %2$d failed)</string>
+    <string name="status_zipping_fmt">Packaging %1$d/%2$d · %3$s</string>
+    <string name="status_saving_fmt">Saving %1$d/%2$d · %3$s</string>
+    <string name="cd_download_reel_fmt">Download %1$s</string>
+    <string name="cd_remove_reel_fmt">Remove %1$s</string>
+    <string name="cd_reel_thumbnail_fmt">Thumbnail for %1$s</string>
+    <string name="cd_open_file">Open saved file</string>
+    <string name="cd_share_file">Share saved file</string>
+    <string name="cd_toggle_token_visibility">Toggle token visibility</string>
+    <string name="cd_logo_mark">ReelGrab mark</string>
+    <string name="privacy_footer">No API keys in app · Secure HTTPS backend · Official access only</string>
+</resources>
